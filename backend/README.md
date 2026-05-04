@@ -100,6 +100,9 @@ bootcamp-backend/
 │           └── service/
 ├── build.gradle.kts
 ├── settings.gradle.kts
+├── .gitattributes
+├── .gitignore
+├── colecao.json
 ├── postman/
 │   ├── assets/
 │   ├── bootcamp-sysmap.postman_collection.json
@@ -236,6 +239,12 @@ O projeto também possui uma coleção Postman pronta para importar e testar a A
 
 ```text
 postman/bootcamp-sysmap.postman_collection.json
+```
+
+Também há uma cópia na raiz, no estilo usado em aula:
+
+```text
+colecao.json
 ```
 
 Environment local:
