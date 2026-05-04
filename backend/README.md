@@ -75,47 +75,41 @@ https://apibootcamp2026.sysmap.com.br/swagger-ui/index.html
 ## ✦ Estrutura do Projeto
 
 ```text
-bootcamp-backend/
-├── src/
-│   ├── main/
-│   │   ├── java/br/com/sysmap/api/
-│   │   │   ├── BootcampApplication.java
-│   │   │   ├── config/
-│   │   │   ├── controller/
-│   │   │   ├── dto/
-│   │   │   ├── entity/
-│   │   │   ├── exception/
-│   │   │   ├── mapper/
-│   │   │   ├── repository/
-│   │   │   ├── security/
-│   │   │   ├── service/
-│   │   │   └── util/
-│   │   └── resources/
-│   │       ├── application.properties
-│   │       ├── db/changelog/
-│   │       └── openapi/sysmap-official-openapi.json
-│   └── test/
-│       └── java/br/com/sysmap/api/
-│           ├── controller/
-│           └── service/
-├── build.gradle.kts
-├── settings.gradle.kts
-├── .gitattributes
-├── .gitignore
-├── colecao.json
-├── postman/
-│   ├── assets/
-│   ├── bootcamp-sysmap.postman_collection.json
-│   ├── bootcamp-sysmap.postman_environment.json
-│   └── README.md
-├── swagger/
-│   ├── README.md
-│   └── openapi.json
-├── Dockerfile
-├── docker-compose.yml
-├── gradlew
-├── gradlew.bat
-└── README.md
+backend/                                      # raiz do projeto back-end no GitHub
+├── src/                                      # código-fonte e testes
+│   ├── main/                                 # aplicação principal
+│   │   ├── java/br/com/sysmap/api/           # pacote base da API Spring Boot
+│   │   │   ├── BootcampApplication.java      # classe main para iniciar o projeto
+│   │   │   ├── config/                       # configurações de segurança, Swagger, JWT e S3
+│   │   │   ├── controller/                   # endpoints REST
+│   │   │   ├── dto/                          # objetos de entrada e saída da API
+│   │   │   ├── entity/                       # entidades JPA do banco
+│   │   │   ├── exception/                    # exceções e tratamento global de erros
+│   │   │   ├── mapper/                       # conversões com MapStruct
+│   │   │   ├── repository/                   # interfaces Spring Data JPA
+│   │   │   ├── security/                     # filtro JWT e autenticação
+│   │   │   ├── service/                      # regras de negócio
+│   │   │   └── util/                         # utilitários do projeto
+│   │   └── resources/                        # configurações e arquivos da aplicação
+│   │       ├── application.properties        # porta, banco, Liquibase, JWT e LocalStack
+│   │       ├── db/changelog/                 # migrations e seeds do Liquibase
+│   │       └── openapi/sysmap-official-openapi.json # contrato OpenAPI espelhado
+│   └── test/                                 # testes automatizados
+│       └── java/br/com/sysmap/api/           # pacote dos testes
+│           ├── controller/                   # testes dos controllers
+│           └── service/                      # testes das regras de negócio
+├── build.gradle.kts                          # dependências e build Gradle
+├── settings.gradle.kts                       # nome do projeto Gradle
+├── .gitattributes                            # padronização de quebras de linha no Git
+├── .gitignore                                # arquivos locais ignorados
+├── colecao.json                              # coleção Postman na raiz, no estilo da aula
+├── postman/                                  # coleção, ambiente e imagem para testes Postman
+├── swagger/                                  # cópia local da documentação OpenAPI
+├── Dockerfile                                # imagem Docker da aplicação
+├── docker-compose.yml                        # PostgreSQL, LocalStack e API
+├── gradlew                                   # Gradle Wrapper para Linux/macOS
+├── gradlew.bat                               # Gradle Wrapper para Windows
+└── README.md                                 # documentação do projeto
 ```
 
 O grupo Gradle do projeto é:
