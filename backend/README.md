@@ -48,8 +48,6 @@ A aplicação foi construída com foco nos requisitos pedidos pela Sysmap e conf
 https://apibootcamp2026.sysmap.com.br/swagger-ui/index.html
 ```
 
-No ambiente local, o Swagger da aplicação espelha o contrato oficial em rotas, schemas, nomes de operações e respostas documentadas.
-
 ---
 
 ## ✦ Tecnologias
@@ -537,5 +535,5 @@ com DTOs, mappers, exceptions e segurança separados para manter o código organ
 ---
 
 <p align="center">
-  Feito com código, café e a elegância sombria de Callisto.
+  Feito com código, café e paciência!
 </p>
