@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                   https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="013-seed-demo-category-activities" author="sysmap">
+        <insert tableName="activities">
+            <column name="id" value="10000000-0000-4000-8000-000000000006"/>
+            <column name="title" value="Tecnologia: Workshop Java"/>
+            <column name="description" value="Workshop pratico de Java e Spring Boot para ganhar XP com check-in."/>
+            <column name="type_id" value="22222222-2222-4222-8222-222222222222"/>
+            <column name="confirmation_code" value="TECH26"/>
+            <column name="image" value="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+            <column name="scheduled_date" valueDate="2026-06-22T19:00:00"/>
+            <column name="created_at" valueDate="2026-05-02T10:50:00"/>
+            <column name="private" valueBoolean="false"/>
+            <column name="creator_id" value="99999999-9999-4999-8999-999999999999"/>
+        </insert>
+        <insert tableName="activity_addresses">
+            <column name="id" value="20000000-0000-4000-8000-000000000006"/>
+            <column name="activity_id" value="10000000-0000-4000-8000-000000000006"/>
+            <column name="latitude" valueNumeric="-23.561414"/>
+            <column name="longitude" valueNumeric="-46.655881"/>
+        </insert>
+
+        <insert tableName="activities">
+            <column name="id" value="10000000-0000-4000-8000-000000000007"/>
+            <column name="title" value="Tecnologia: Hackathon"/>
+            <column name="description" value="Maratona de desenvolvimento para criar solucoes em equipe e confirmar presenca."/>
+            <column name="type_id" value="22222222-2222-4222-8222-222222222222"/>
+            <column name="confirmation_code" value="HACK26"/>
+            <column name="image" value="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+            <column name="scheduled_date" valueDate="2026-06-24T18:30:00"/>
+            <column name="created_at" valueDate="2026-05-02T11:00:00"/>
+            <column name="private" valueBoolean="false"/>
+            <column name="creator_id" value="99999999-9999-4999-8999-999999999999"/>
+        </insert>
+        <insert tableName="activity_addresses">
+            <column name="id" value="20000000-0000-4000-8000-000000000007"/>
+            <column name="activity_id" value="10000000-0000-4000-8000-000000000007"/>
+            <column name="latitude" valueNumeric="-25.437238"/>
+            <column name="longitude" valueNumeric="-49.269972"/>
+        </insert>
+
+        <insert tableName="activities">
+            <column name="id" value="10000000-0000-4000-8000-000000000008"/>
+            <column name="title" value="Arte: Oficina de Pintura"/>
+            <column name="description" value="Oficina de pintura para explorar criatividade e ganhar XP ao fazer check-in."/>
+            <column name="type_id" value="33333333-3333-4333-8333-333333333333"/>
+            <column name="confirmation_code" value="PINT26"/>
+            <column name="image" value="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+            <column name="scheduled_date" valueDate="2026-06-26T20:00:00"/>
+            <column name="created_at" valueDate="2026-05-02T11:10:00"/>
+            <column name="private" valueBoolean="false"/>
+            <column name="creator_id" value="99999999-9999-4999-8999-999999999999"/>
+        </insert>
+        <insert tableName="activity_addresses">
+            <column name="id" value="20000000-0000-4000-8000-000000000008"/>
+            <column name="activity_id" value="10000000-0000-4000-8000-000000000008"/>
+            <column name="latitude" valueNumeric="-22.912164"/>
+            <column name="longitude" valueNumeric="-43.175002"/>
+        </insert>
+
+        <insert tableName="activities">
+            <column name="id" value="10000000-0000-4000-8000-000000000009"/>
+            <column name="title" value="Arte: Exposicao Urbana"/>
+            <column name="description" value="Visita guiada por exposicao urbana com confirmacao de presenca."/>
+            <column name="type_id" value="33333333-3333-4333-8333-333333333333"/>
+            <column name="confirmation_code" value="ARTE26"/>
+            <column name="image" value="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+            <column name="scheduled_date" valueDate="2026-06-28T17:00:00"/>
+            <column name="created_at" valueDate="2026-05-02T11:20:00"/>
+            <column name="private" valueBoolean="false"/>
+            <column name="creator_id" value="99999999-9999-4999-8999-999999999999"/>
+        </insert>
+        <insert tableName="activity_addresses">
+            <column name="id" value="20000000-0000-4000-8000-000000000009"/>
+            <column name="activity_id" value="10000000-0000-4000-8000-000000000009"/>
+            <column name="latitude" valueNumeric="-19.919052"/>
+            <column name="longitude" valueNumeric="-43.938668"/>
+        </insert>
+
+        <insert tableName="activities">
+            <column name="id" value="10000000-0000-4000-8000-000000000010"/>
+            <column name="title" value="Gastronomia: Aula de Culinaria"/>
+            <column name="description" value="Aula pratica de culinaria para aprender receitas e ganhar XP com check-in."/>
+            <column name="type_id" value="44444444-4444-4444-8444-444444444444"/>
+            <column name="confirmation_code" value="FOOD26"/>
+            <column name="image" value="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+            <column name="scheduled_date" valueDate="2026-07-01T19:30:00"/>
+            <column name="created_at" valueDate="2026-05-02T11:30:00"/>
+            <column name="private" valueBoolean="false"/>
+            <column name="creator_id" value="99999999-9999-4999-8999-999999999999"/>
+        </insert>
+        <insert tableName="activity_addresses">
+            <column name="id" value="20000000-0000-4000-8000-000000000010"/>
+            <column name="activity_id" value="10000000-0000-4000-8000-000000000010"/>
+            <column name="latitude" valueNumeric="-23.589705"/>
+            <column name="longitude" valueNumeric="-46.634319"/>
+        </insert>
+
+        <insert tableName="activities">
+            <column name="id" value="10000000-0000-4000-8000-000000000011"/>
+            <column name="title" value="Gastronomia: Degustacao"/>
+            <column name="description" value="Degustacao guiada para conhecer novos sabores e confirmar presenca."/>
+            <column name="type_id" value="44444444-4444-4444-8444-444444444444"/>
+            <column name="confirmation_code" value="GASTRO"/>
+            <column name="image" value="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+            <column name="scheduled_date" valueDate="2026-07-03T20:00:00"/>
+            <column name="created_at" valueDate="2026-05-02T11:40:00"/>
+            <column name="private" valueBoolean="false"/>
+            <column name="creator_id" value="99999999-9999-4999-8999-999999999999"/>
+        </insert>
+        <insert tableName="activity_addresses">
+            <column name="id" value="20000000-0000-4000-8000-000000000011"/>
+            <column name="activity_id" value="10000000-0000-4000-8000-000000000011"/>
+            <column name="latitude" valueNumeric="-25.429596"/>
+            <column name="longitude" valueNumeric="-49.271272"/>
+        </insert>
+
+        <insert tableName="activities">
+            <column name="id" value="10000000-0000-4000-8000-000000000012"/>
+            <column name="title" value="Musica: Sarau Acustico"/>
+            <column name="description" value="Sarau acustico com artistas locais e check-in para receber XP."/>
+            <column name="type_id" value="55555555-5555-4555-8555-555555555555"/>
+            <column name="confirmation_code" value="SARAU6"/>
+            <column name="image" value="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+            <column name="scheduled_date" valueDate="2026-07-05T21:00:00"/>
+            <column name="created_at" valueDate="2026-05-02T11:50:00"/>
+            <column name="private" valueBoolean="false"/>
+            <column name="creator_id" value="99999999-9999-4999-8999-999999999999"/>
+        </insert>
+        <insert tableName="activity_addresses">
+            <column name="id" value="20000000-0000-4000-8000-000000000012"/>
+            <column name="activity_id" value="10000000-0000-4000-8000-000000000012"/>
+            <column name="latitude" valueNumeric="-22.984949"/>
+            <column name="longitude" valueNumeric="-43.204197"/>
+        </insert>
+
+        <insert tableName="activities">
+            <column name="id" value="10000000-0000-4000-8000-000000000013"/>
+            <column name="title" value="Musica: Festival Indie"/>
+            <column name="description" value="Festival de bandas independentes para curtir musica e confirmar presenca."/>
+            <column name="type_id" value="55555555-5555-4555-8555-555555555555"/>
+            <column name="confirmation_code" value="MUSIC1"/>
+            <column name="image" value="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+            <column name="scheduled_date" valueDate="2026-07-08T22:00:00"/>
+            <column name="created_at" valueDate="2026-05-02T12:00:00"/>
+            <column name="private" valueBoolean="false"/>
+            <column name="creator_id" value="99999999-9999-4999-8999-999999999999"/>
+        </insert>
+        <insert tableName="activity_addresses">
+            <column name="id" value="20000000-0000-4000-8000-000000000013"/>
+            <column name="activity_id" value="10000000-0000-4000-8000-000000000013"/>
+            <column name="latitude" valueNumeric="-19.932900"/>
+            <column name="longitude" valueNumeric="-43.938000"/>
+        </insert>
+    </changeSet>
+</databaseChangeLog>

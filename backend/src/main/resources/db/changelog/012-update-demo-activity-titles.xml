@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                   https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="012-update-demo-activity-titles" author="sysmap">
+        <update tableName="activities">
+            <column name="title" value="Esporte: Futebol"/>
+            <where>id = '10000000-0000-4000-8000-000000000001'</where>
+        </update>
+        <update tableName="activities">
+            <column name="title" value="Esporte: Corrida"/>
+            <where>id = '10000000-0000-4000-8000-000000000002'</where>
+        </update>
+        <update tableName="activities">
+            <column name="title" value="Esporte: Basquete"/>
+            <where>id = '10000000-0000-4000-8000-000000000003'</where>
+        </update>
+        <update tableName="activities">
+            <column name="title" value="Esporte: Volei"/>
+            <where>id = '10000000-0000-4000-8000-000000000004'</where>
+        </update>
+        <update tableName="activities">
+            <column name="title" value="Esporte: Trilha"/>
+            <where>id = '10000000-0000-4000-8000-000000000005'</where>
+        </update>
+    </changeSet>
+</databaseChangeLog>

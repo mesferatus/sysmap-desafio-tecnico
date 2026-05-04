@@ -1,0 +1,14 @@
+#!/bin/sh
+
+APP_HOME=$(cd "${0%/*}" || exit 1; pwd -P)
+CLASSPATH=$APP_HOME/gradle/wrapper/gradle-wrapper.jar
+
+if [ ! -f "$CLASSPATH" ]; then
+  if command -v gradle >/dev/null 2>&1; then
+    exec gradle "$@"
+  fi
+  echo "Gradle wrapper jar not found at $CLASSPATH and no local gradle command is available. Use Docker to build this project." >&2
+  exit 1
+fi
+
+exec java -classpath "$CLASSPATH" org.gradle.wrapper.GradleWrapperMain "$@"

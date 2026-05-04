@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                   https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="007-create-user-achievements" author="sysmap">
+        <createTable tableName="user_achievements">
+            <column name="id" type="UUID" defaultValueComputed="gen_random_uuid()">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="user_id" type="UUID">
+                <constraints nullable="false" foreignKeyName="fk_user_achievements_user" referencedTableName="users" referencedColumnNames="id"/>
+            </column>
+            <column name="achievement_id" type="UUID">
+                <constraints nullable="false" foreignKeyName="fk_user_achievements_achievement" referencedTableName="achievements" referencedColumnNames="id"/>
+            </column>
+        </createTable>
+        <addUniqueConstraint tableName="user_achievements" columnNames="user_id,achievement_id" constraintName="uk_user_achievement"/>
+    </changeSet>
+</databaseChangeLog>

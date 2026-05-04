@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                   https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="010-seed-achievements" author="sysmap">
+        <insert tableName="achievements">
+            <column name="id" value="aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1"/>
+            <column name="criterion" value="FIRST_CHECKIN"/>
+            <column name="name" value="Primeiro Check-in"/>
+        </insert>
+        <insert tableName="achievements">
+            <column name="id" value="aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa2"/>
+            <column name="criterion" value="FIRST_ACTIVITY"/>
+            <column name="name" value="Criador de Atividades"/>
+        </insert>
+        <insert tableName="achievements">
+            <column name="id" value="aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa3"/>
+            <column name="criterion" value="FIRST_CONCLUDED"/>
+            <column name="name" value="Organizador Experiente"/>
+        </insert>
+        <insert tableName="achievements">
+            <column name="id" value="aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa4"/>
+            <column name="criterion" value="FIRST_LEVEL_UP"/>
+            <column name="name" value="Subindo de Nível"/>
+        </insert>
+        <insert tableName="achievements">
+            <column name="id" value="aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa5"/>
+            <column name="criterion" value="FIRST_AVATAR_CHANGE"/>
+            <column name="name" value="Foto Nova"/>
+        </insert>
+    </changeSet>
+</databaseChangeLog>
