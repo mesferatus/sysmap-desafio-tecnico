@@ -1,0 +1,52 @@
+# Dependências
+node_modules/
+
+# Android build
+android/build/
+android/.gradle/
+android/app/build/
+android/.cxx/
+android/app/.cxx/
+android/app/src/main/assets/index.android.bundle
+android/app/src/main/assets/index.android.bundle.meta
+android/link-assets-manifest.json
+
+# iOS
+ios/build/
+ios/Pods/
+ios/*.xcworkspace
+ios/link-assets-manifest.json
+
+# Chaves e configs locais — NUNCA subir
+android/local.properties
+.env
+.env.local
+.env.*
+.env.*.local
+
+# Keystore de release
+*.keystore
+*.jks
+!android/app/debug.keystore
+
+# Metro
+.metro-cache/
+.expo/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+.codex/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testes
+coverage/
