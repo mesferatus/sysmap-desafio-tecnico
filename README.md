@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://camo.githubusercontent.com/4599ca1394a99baf1da80abfdad5565500a097734a214f94aaffe16fab2c9b1c/68747470733a2f2f643333356c75757075677379322e636c6f756466726f6e742e6e65742f636d732f66696c65732f3430333630392f313733393739383434322f24703433696a73396e7a7a68" alt="Programa Trainee Sysmap de Excelência Full Stack" width="720"/>
+  <img src="https://d335luupugsy2.cloudfront.net/cms/files/403609/1774877266/$0tx9ny98oudg" alt="Programa Trainee Sysmap de Excelência Full Stack" width="720"/>
 </p>
 
 <p align="center">
